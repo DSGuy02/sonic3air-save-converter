@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sonic3air-save-converter"
+version = "1.0.0"
+description = "Bidirectional Sonic 3 A.I.R. save data converter and inspector (PC <-> Android, Legacy v22-v24 <-> Modern v24.12+/v26+)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+s3air-convert = "sonic3air_save_converter.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sonic3air_save_converter*"]
